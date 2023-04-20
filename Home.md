@@ -1,4 +1,5 @@
-<br>
+<br align="center">
+
 Welcome to the FNF-PsyEngine wiki!
 
 # Frequently Asked Questions
@@ -30,3 +31,5 @@ Main Credits
 Shadow Mario::shadowmario::Main Programmer of Psych Engine::https://twitter.com/Shadow_Mario_::0xFFFFDD33
 BBPanzu::bb-panzu::Assistant Programmer of Psych Engine::https://twitter.com/bbsub3::0xFFFFDD33
 ```
+
+</br>
