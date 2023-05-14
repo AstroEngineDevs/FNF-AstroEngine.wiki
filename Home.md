@@ -1,6 +1,8 @@
-<br align="center">
+<div align="center">
 
-Welcome to the FNF-PsyEngine wiki!
+<h1>Welcome to the Psy Engine wiki!</h1>
+<img  style="border-radius:10px" src="https://raw.githubusercontent.com/Hackx2/FNF-PsyEngine/main/documentation/public/img/gitBanner.png">
+<br>
 
 # Frequently Asked Questions
 ## Q: "I'm using the Downloaded Build, the Engine can't find an specific file!"
@@ -32,4 +34,4 @@ Shadow Mario::shadowmario::Main Programmer of Psych Engine::https://twitter.com/
 BBPanzu::bb-panzu::Assistant Programmer of Psych Engine::https://twitter.com/bbsub3::0xFFFFDD33
 ```
 
-</br>
+</div >
