@@ -1,4 +1,4 @@
-Those are the versions of my downloaded libraries, if you're struggling to get it to compile, you should try them out, as it's confirmed that they're functional for Psych 0.7.2, in alphabetical order:
+Those are the versions of my downloaded libraries, if you're struggling to get it to compile, you should try them out, as it's confirmed that they're functional for Astro 0.2.1, in alphabetical order:
 
 [Haxe 4.3.2](https://haxe.org/download/version/4.3.2/)
 
