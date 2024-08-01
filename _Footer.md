@@ -1,14 +1,12 @@
-# Convert Shadertoy To GLSL Shader
+# Convert [Shadertoy](https://www.shadertoy.com/) To GLSL Shader
 
-Hello Guys! we are going to convert some shadertoy shader to Haxe/GLSL Shader!
-I didn't try this at mod folders/lua so idk this works.
+Here's some info about [GLSL](https://thebookofshaders.com/) Shaders.
 
-You should know about [GLSL](https://thebookofshaders.com/) Shaders. If you're not, it will be hard.
+Initial [Shadertoy](https://www.shadertoy.com/) Code.
 
-First, you need to find shader at [this](https://www.shadertoy.com/) site.
-If you find the Shader, Copy the code and Paste to your favorite text editor.
+*Color Shifting Shader*
 
-So, this is my code. (shadertoy)
+```glsl
 void mainImage( out vec4 fragColor, in vec2 fragCoord )
 {
     float amp = 0.0125;
@@ -20,39 +18,71 @@ void mainImage( out vec4 fragColor, in vec2 fragCoord )
     tex.a = texture(iChannel0, uv).a;
     fragColor = tex;
 }
-this shader is shifts the color of the screen.
+```
+1. Header:\
+Add `#pragma header` at the first line of the shader.
+```glsl
+#pragma header
 
-now i'll tell you how to convert this.
-first, you need to add #pragma header at the first line of the shader.
-haxe will fill the their functions to there.
+void mainImage()
+{
 
-1. Covert Variables
-iTime
-you need to add uniform float name;
-at before the mainImage() function. (you can write any of name in name)
-and change all of iTimes to .
+}
+```
 
-uv
-If you see vec2 uv or fragCoord/iResolution.xy, change that code to openfl_TextureCoordv
-It is just like that.
-texture
-The texture() function needs to be like texture2D()
-iChannel#
-This is about samplers (that shows images or something.)
-If theres only iChannel0, or sampler, change all of that to bitmap.
-If theres not one of them. they can be defined with BitmapData.
+2. Converting Variables:\
+*Add* `uniform float name;` before the mainImage() function.
+```glsl
+#pragma header
 
-2. Maybe end?
-you need to add this in the bottom of the line.
-void main()
+uniform float iTime;
+
+void mainImage( out vec4 fragColor, in vec2 fragCoord )
+{
+
+}
+```
+3. FragCoord:\
+If you see `fragCoord/iResolution.xy`, change that code to `openfl_TextureCoordv`
+```glsl
+#pragma header
+
+uniform float iTime;
+
+void mainImage( out vec4 fragColor, in vec2 fragCoord )
+{
+   vec2 uv = openfl_TextureCoordv;
+}
+```
+
+4. Texture:\
+The `texture()` should be `texture2D()`
+```glsl
+texture2D()
+```
+
+5. iChannel#:\
+iChannel's are samplers (That displays images)
+If there is only `iChannel0`, or `sampler`, change them to `bitmap`.
+If there is more than one then use `BitmapData`.
+```glsl
+texture2D(bitmap, x)
+```
+
+6. End:\
+Add this to the end of the shader
+```glsl
+void main(out vec4 fragColor, in vec2 fragCoord)
 {
 	mainImage(gl_FragColor, gl_FragCoord);
 }
-I Think That's End.
-Congrats If your shader working.
+```
 
-Converted Code:
+# Converted Code:
+```glsl
 #pragma header
+
+uniform float iTime;
 
 void mainImage( out vec4 fragColor, in vec2 fragCoord )
 {
@@ -69,4 +99,4 @@ void mainImage( out vec4 fragColor, in vec2 fragCoord )
 void main() {
     mainImage(gl_FragColor, gl_FragCoord);
 }
-also you can replace amp to add or remove the glitch.
+```
