@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Welcome to the Psy Engine wiki!</h1>
+<h1>Welcome to the Astro Engine wiki!</h1>
 <img  style="border-radius:10px" src="https://raw.githubusercontent.com/Hackx2/FNF-PsyEngine/main/documentation/public/img/gitBanner.png">
 <br>
 
@@ -30,6 +30,7 @@ for a title, just have the name
 EX:
 ```txt
 Main Credits
+Hackx2::hackx2::MainProgrammer of Astro Engine::https://twitter.com/AnimatesHack::0xFFFFDD33
 Shadow Mario::shadowmario::Main Programmer of Psych Engine::https://twitter.com/Shadow_Mario_::0xFFFFDD33
 BBPanzu::bb-panzu::Assistant Programmer of Psych Engine::https://twitter.com/bbsub3::0xFFFFDD33
 ```
